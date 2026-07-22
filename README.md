@@ -23,3 +23,15 @@
 ```
 <img src onerror="Function`al\x65rt\x281\x29`()">
 ```
+```
+<x x="&quot;"onerror=[JS]>
+```
+```
+<details/open/id="&quot;"ontoggle=[JS]>
+```
+```
+<details/open/id="&quot;"ontoggle=[JS]>
+```
+```
+<details open id="' &quot;'"ontoggle=[JS]>
+```
